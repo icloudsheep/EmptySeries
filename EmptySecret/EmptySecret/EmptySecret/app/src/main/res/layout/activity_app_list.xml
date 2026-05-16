@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/mainThemeColor"
+    tools:context=".AppListActivity">
+    
+    <include layout="@layout/tool_topic_bar"/>
+
+    <!--About-->
+    <TextView
+        android:id="@+id/appListActivityAboutBack"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:layout_marginStart="@dimen/appListActivityStartMargin"
+        android:layout_marginTop="80dp"
+        android:layout_marginEnd="@dimen/appListActivityEndMargin"
+        android:background="@drawable/edit"
+        android:gravity="center_horizontal"
+        android:text=""
+        android:textSize="12sp" />
+
+    <ImageView
+        android:id="@+id/appListActivityAboutImage"
+        android:background="@drawable/round"
+        android:layout_marginBottom="45dp"
+        android:layout_marginStart="11dp"
+        android:layout_alignBottom="@+id/appListActivityAboutBack"
+        android:layout_alignStart="@+id/appListActivityAboutBack"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:src="@mipmap/about" />
+
+    <ImageView
+        android:id="@+id/appListActivityAboutLink"
+        android:background="@drawable/round"
+        android:layout_marginBottom="45dp"
+        android:layout_marginEnd="11dp"
+        android:layout_alignBottom="@+id/appListActivityAboutBack"
+        android:layout_alignEnd="@+id/appListActivityAboutBack"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:src="@mipmap/link" />
+
+    <TextView
+        android:id="@+id/appListActivityAboutTopic"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignStart="@+id/appListActivityAboutBack"
+        android:layout_alignTop="@+id/appListActivityAboutBack"
+        android:layout_alignEnd="@+id/appListActivityAboutBack"
+        android:layout_alignBottom="@+id/appListActivityAboutBack"
+        android:layout_marginStart="52dp"
+        android:layout_marginEnd="52dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="60dp"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:gravity="bottom"
+        android:textColor="@color/black"
+        android:text="@string/appListActivityAboutTopic"/>
+
+    <TextView
+        android:id="@+id/appListActivityAboutText"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignStart="@+id/appListActivityAboutBack"
+        android:layout_alignTop="@+id/appListActivityAboutBack"
+        android:layout_alignEnd="@+id/appListActivityAboutBack"
+        android:layout_alignBottom="@+id/appListActivityAboutBack"
+        android:layout_marginStart="52dp"
+        android:layout_marginTop="62dp"
+        android:layout_marginEnd="52dp"
+        android:layout_marginBottom="16dp"
+        android:textSize="12sp"
+        android:text="@string/appListActivityAboutText" />
+
+</RelativeLayout>

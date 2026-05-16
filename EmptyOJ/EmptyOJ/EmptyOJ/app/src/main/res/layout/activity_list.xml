@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ListActivity">
+
+    <include layout="@layout/activity_default_bar"/>
+
+    <!--所有-->
+    <include layout="@layout/list_button_layout_1"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/devide_line"
+        android:layout_gravity="bottom"/>
+
+    <!--在线-->
+    <include layout="@layout/list_button_layout_2"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/devide_line"
+        android:layout_gravity="bottom"/>
+
+    <!--过滤-->
+    <include layout="@layout/list_button_layout_5"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/devide_line"
+        android:layout_gravity="bottom"/>
+
+    <!--配置-->
+    <include layout="@layout/list_button_layout_6"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/devide_line"
+        android:layout_gravity="bottom"/>
+
+    <!--日志-->
+    <include layout="@layout/list_button_layout_4"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/devide_line"
+        android:layout_gravity="bottom"/>
+
+    <!--隐私-->
+    <include layout="@layout/list_button_layout_7"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/devide_line"
+        android:layout_gravity="bottom"/>
+
+    <!--数据-->
+    <include layout="@layout/list_button_layout_9"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/devide_line"
+        android:layout_gravity="bottom"/>
+
+    <!--捐赠-->
+    <include layout="@layout/list_button_layout_8"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/devide_line"
+        android:layout_gravity="bottom"/>
+
+    <!--关于-->
+    <include layout="@layout/list_button_layout_3"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/devide_line"
+        android:layout_gravity="bottom"/>
+
+</LinearLayout>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/web_toolbar_top_height"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_margin="@dimen/web_toolbar_top_margin"
+    android:background="@color/app_main_theme_color">
+
+    <ImageView
+        android:padding="16dp"
+        android:id="@+id/web_toolbar_top_favicon"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="8dp"
+        android:background="@drawable/button_blur"
+        android:src="@mipmap/web" />
+
+    <TextView
+        android:id="@+id/web_toolbar_top_topic"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginStart="@dimen/web_toolbar_top_view_margin_start"
+        android:layout_marginTop="@dimen/web_toolbar_top_view_margin_top"
+        android:layout_marginEnd="@dimen/web_toolbar_top_view_margin_end"
+        android:layout_marginBottom="@dimen/web_toolbar_top_view_margin_bottom"
+        android:gravity="center_vertical"
+        android:text=""
+        android:singleLine="true"
+        android:ellipsize="marquee"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:marqueeRepeatLimit="-1"
+        android:textSize="@dimen/web_toolbar_top_topic_textsize"
+        android:textStyle="bold" />
+
+    <ImageView
+        android:id="@+id/web_toolbar_top_account"
+        android:layout_width="50dp"
+        android:layout_height="match_parent"
+        android:layout_alignParentEnd="true"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/button_blur"
+        android:padding="14dp"
+        android:src="@mipmap/about" />
+
+    <ImageView
+        android:id="@+id/web_toolbar_top_refresh"
+        android:layout_width="50dp"
+        android:layout_height="match_parent"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="58dp"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/button_blur"
+        android:padding="15dp"
+        android:src="@mipmap/refresh" />
+
+    <ProgressBar
+        android:id="@+id/web_toolbar_top_progress"
+        android:layout_width="match_parent"
+        android:layout_alignParentBottom="true"
+        android:layout_height="1dp"
+        android:max="100"
+        android:progress="0"
+        style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+        android:progressDrawable="@drawable/web_progress_style"/>
+
+</RelativeLayout>

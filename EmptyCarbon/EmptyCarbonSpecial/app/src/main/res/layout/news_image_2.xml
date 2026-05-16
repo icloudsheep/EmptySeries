@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/news_image_height"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/layout_blur"
+    android:layout_marginTop="@dimen/news_image_margin_top"
+    android:layout_marginBottom="@dimen/news_image_margin_bottom"
+    android:layout_marginStart="@dimen/news_image_margin_start"
+    android:layout_marginEnd="@dimen/news_image_margin_end">
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/news_image_2_image"
+        android:layout_marginTop="@dimen/news_image_image_margin_top"
+        android:layout_marginStart="@dimen/news_image_image_margin_start"
+        android:layout_marginEnd="@dimen/news_image_image_margin_end"
+        android:layout_marginBottom="@dimen/news_image_image_margin_bottom"
+        android:layout_width="match_parent"
+        android:layout_height="130dp"
+        android:scaleType="centerCrop"
+        android:src="@mipmap/loading_gif"
+        app:shapeAppearance="@style/roundedCornerStyle"/>
+</RelativeLayout>

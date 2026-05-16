@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".DataActivity">
+
+    <include layout="@layout/activity_default_bar"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="70dp">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/dataActivityLogFileTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:layout_marginStart="@dimen/marginNumber"
+                android:layout_marginEnd="@dimen/marginNumber"
+                android:text="Log" />
+
+            <TextView
+                android:id="@+id/dataActivityLogFileText"
+                android:layout_width="match_parent"
+                android:layout_marginStart="@dimen/marginNumber"
+                android:layout_marginEnd="@dimen/marginNumber"
+                android:layout_height="wrap_content"
+                android:text="1111"
+                android:textColor="@color/black"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/dataActivityUseNumberTitle"
+                android:layout_marginTop="@dimen/marginNumber"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:layout_marginStart="@dimen/marginNumber"
+                android:layout_marginEnd="@dimen/marginNumber"
+                android:text="UseNumber" />
+
+            <TextView
+                android:id="@+id/dataActivityUseNumberText"
+                android:layout_width="match_parent"
+                android:layout_marginStart="@dimen/marginNumber"
+                android:layout_marginEnd="@dimen/marginNumber"
+                android:layout_height="wrap_content"
+                android:text="1111"
+                android:textColor="@color/black"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/dataActivityMainSwitchConfigTitle"
+                android:layout_marginTop="@dimen/marginNumber"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:layout_marginStart="@dimen/marginNumber"
+                android:layout_marginEnd="@dimen/marginNumber"
+                android:text="MainSwitchConfig" />
+
+            <TextView
+                android:id="@+id/dataActivityMainSwitchConfigText"
+                android:layout_width="match_parent"
+                android:layout_marginStart="@dimen/marginNumber"
+                android:layout_marginEnd="@dimen/marginNumber"
+                android:layout_height="wrap_content"
+                android:text="1111"
+                android:textColor="@color/black"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/dataActivityFilerRuleTitle"
+                android:layout_marginTop="@dimen/marginNumber"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:layout_marginStart="@dimen/marginNumber"
+                android:layout_marginEnd="@dimen/marginNumber"
+                android:text="FilerRule" />
+
+            <TextView
+                android:id="@+id/dataActivityFilerRuleText"
+                android:layout_width="match_parent"
+                android:layout_marginStart="@dimen/marginNumber"
+                android:layout_marginEnd="@dimen/marginNumber"
+                android:layout_height="wrap_content"
+                android:text="1111"
+                android:textColor="@color/black"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/dataActivityFilerSwitchTitle"
+                android:layout_marginTop="@dimen/marginNumber"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:layout_marginStart="@dimen/marginNumber"
+                android:layout_marginEnd="@dimen/marginNumber"
+                android:text="FilerSwitch" />
+
+            <TextView
+                android:id="@+id/dataActivityFilerSwitchText"
+                android:layout_width="match_parent"
+                android:layout_marginStart="@dimen/marginNumber"
+                android:layout_marginEnd="@dimen/marginNumber"
+                android:layout_height="wrap_content"
+                android:text="1111"
+                android:textColor="@color/black"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/dataActivityFilerSwitchForTasksTitle"
+                android:layout_marginTop="@dimen/marginNumber"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:layout_marginStart="@dimen/marginNumber"
+                android:layout_marginEnd="@dimen/marginNumber"
+                android:text="FilerSwitchForTasks" />
+
+            <TextView
+                android:id="@+id/dataActivityFilerSwitchForTasksText"
+                android:layout_width="match_parent"
+                android:layout_marginStart="@dimen/marginNumber"
+                android:layout_marginEnd="@dimen/marginNumber"
+                android:layout_height="wrap_content"
+                android:text="1111"
+                android:textColor="@color/black"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/dataActivitySetFile_AUSTOJ_Title"
+                android:layout_marginTop="@dimen/marginNumber"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:layout_marginStart="@dimen/marginNumber"
+                android:layout_marginEnd="@dimen/marginNumber"
+                android:text="SetFile_AUSTOJ" />
+
+            <TextView
+                android:id="@+id/dataActivitySetFile_AUSTOJ_Text"
+                android:layout_width="match_parent"
+                android:layout_marginStart="@dimen/marginNumber"
+                android:layout_marginEnd="@dimen/marginNumber"
+                android:layout_height="wrap_content"
+                android:text="1111"
+                android:textColor="@color/black"
+                android:textSize="12sp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <ImageView
+        android:id="@+id/dataActivityReFreshImage"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="@dimen/marginNumber"
+        android:layout_marginBottom="@dimen/marginNumber"
+        android:src="@mipmap/refresh"/>
+
+</RelativeLayout>

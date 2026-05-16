@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:orientation="vertical"
+    tools:ignore="UseSwitchCompatOrMaterialXml">
+
+    <include layout="@layout/activity_default_bar"/>
+
+    <include layout="@layout/topic_layout"/>
+
+    <Switch
+        android:id="@+id/mainActivitySc1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/marginNumber"
+        android:layout_marginRight="@dimen/marginNumber"
+        android:layout_marginTop="@dimen/marginLessNumber"
+        android:gravity="center_vertical"
+        android:text="@string/mainActivitySc1_text"/>
+
+    <include layout="@layout/topic_layout_2"/>
+
+    <ScrollView
+        android:layout_marginTop="@dimen/marginLessNumber"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <include layout="@layout/recent_task_layout_1"/>
+
+            <include layout="@layout/recent_task_layout_2"/>
+
+            <include layout="@layout/recent_task_layout_3"/>
+
+            <include layout="@layout/recent_task_layout_4"/>
+
+            <include layout="@layout/recent_task_layout_5"/>
+
+            <include layout="@layout/recent_task_layout_6"/>
+
+            <include layout="@layout/recent_task_layout_7"/>
+
+            <include layout="@layout/recent_task_layout_8"/>
+
+            <include layout="@layout/recent_task_layout_9"/>
+
+            <include layout="@layout/recent_task_layout_10"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+
+
+</LinearLayout>

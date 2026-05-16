@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AboutActivity">
+
+    <include layout="@layout/activity_default_bar"/>
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="90dp"
+        android:src="@mipmap/back_lesswide"
+        android:layout_marginStart="14dp"
+        android:layout_marginEnd="14dp"
+        android:scaleType="fitXY"
+        android:layout_marginTop="80dp"/>
+
+    <ImageView
+        android:id="@+id/aboutActivityCoderImage"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_marginStart="30dp"
+        android:layout_marginTop="95dp"
+        android:src="@mipmap/panda_complete" />
+
+    <TextView
+        android:id="@+id/aboutActivityCoderTopic"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="105dp"
+        android:layout_marginTop="97dp"
+        android:textColor="@color/black"
+        android:layout_marginRight="@dimen/marginNumber"
+        android:gravity="left"
+        android:text="开发者"
+        android:textSize="15dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/aboutActivityCoderText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="105dp"
+        android:layout_marginTop="102dp"
+        android:layout_marginRight="@dimen/marginNumber"
+        android:gravity="left"
+        android:text="@string/aboutActivityCoderName"
+        android:textSize="12dp"
+        android:textStyle="bold" />
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="215dp"
+        android:src="@mipmap/back_wide"
+        android:layout_marginStart="@dimen/marginNumber"
+        android:layout_marginEnd="@dimen/marginNumber"
+        android:scaleType="fitXY"
+        android:layout_marginTop="190dp"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="180dp"
+        android:layout_marginStart="-10dp"
+        android:layout_marginTop="210dp"
+        android:layout_marginEnd="-10dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <!-- 1 预留位-->
+
+            <!-- 2 -->
+            <ImageView
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginStart="48dp"
+                android:layout_marginTop="0dp"
+                android:src="@mipmap/dream_provider_2_round" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="103dp"
+                android:layout_marginTop="-37dp"
+                android:layout_marginRight="@dimen/marginNumber"
+                android:gravity="left"
+                android:text="梦想赞助商"
+                android:textColor="@color/black"
+                android:textSize="12dp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="103dp"
+                android:layout_marginTop="3dp"
+                android:layout_marginRight="@dimen/marginNumber"
+                android:gravity="left"
+                android:text="@string/aboutActivityDream_2"
+                android:textSize="12dp"
+                android:textStyle="bold" />
+
+            <!-- 3 -->
+            <ImageView
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginStart="48dp"
+                android:layout_marginTop="15dp"
+                android:src="@mipmap/dream_provider_3_round" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="103dp"
+                android:layout_marginTop="-37dp"
+                android:layout_marginRight="@dimen/marginNumber"
+                android:gravity="left"
+                android:text="梦想赞助商"
+                android:textColor="@color/black"
+                android:textSize="12dp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="103dp"
+                android:layout_marginTop="3dp"
+                android:layout_marginRight="@dimen/marginNumber"
+                android:gravity="left"
+                android:text="@string/aboutActivityDream_3"
+                android:textSize="12dp"
+                android:textStyle="bold" />
+
+            <!-- 4 -->
+            <ImageView
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginStart="48dp"
+                android:layout_marginTop="15dp"
+                android:src="@mipmap/dream_provider_4_round" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="103dp"
+                android:layout_marginTop="-37dp"
+                android:layout_marginRight="@dimen/marginNumber"
+                android:gravity="left"
+                android:text="梦想赞助商"
+                android:textColor="@color/black"
+                android:textSize="12dp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="103dp"
+                android:layout_marginTop="3dp"
+                android:layout_marginRight="@dimen/marginNumber"
+                android:gravity="left"
+                android:text="@string/aboutActivityDream_4"
+                android:textSize="12dp"
+                android:textStyle="bold" />
+
+            <!-- 5 -->
+            <ImageView
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginStart="48dp"
+                android:layout_marginTop="15dp"
+                android:src="@mipmap/dream_provider_5_round" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="103dp"
+                android:layout_marginTop="-37dp"
+                android:layout_marginRight="@dimen/marginNumber"
+                android:gravity="left"
+                android:text="梦想赞助商"
+                android:textColor="@color/black"
+                android:textSize="12dp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="103dp"
+                android:layout_marginTop="3dp"
+                android:layout_marginRight="@dimen/marginNumber"
+                android:gravity="left"
+                android:text="@string/aboutActivityDream_5"
+                android:textSize="12dp"
+                android:textStyle="bold" />
+
+            <!-- 6 -->
+            <ImageView
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginStart="48dp"
+                android:layout_marginTop="15dp"
+                android:src="@mipmap/dream_provider_1_round" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="103dp"
+                android:layout_marginTop="-37dp"
+                android:layout_marginRight="@dimen/marginNumber"
+                android:gravity="left"
+                android:text="梦想赞助商"
+                android:textColor="@color/black"
+                android:textSize="12dp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="103dp"
+                android:layout_marginTop="3dp"
+                android:layout_marginRight="@dimen/marginNumber"
+                android:gravity="left"
+                android:text="@string/aboutActivityDream_1"
+                android:textSize="12dp"
+                android:textStyle="bold" />
+
+            <!--排名不分先后-->
+            <TextView
+                android:layout_marginTop="@dimen/marginNumber"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:textColor="@color/black"
+                android:textSize="12sp"
+                android:text="以上排名不分先后"/>
+        </LinearLayout>
+    </ScrollView>
+
+    <TextView
+        android:id="@+id/aboutActivityUpdateInfoTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/aboutActivityUpdateInfoTitle"
+        android:gravity="left"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:layout_marginLeft="38dp"
+        android:layout_marginRight="36dp"
+        android:layout_marginTop="430dp"/>
+
+    <TextView
+        android:id="@+id/aboutActivityUpdateInfoText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="38dp"
+        android:layout_marginTop="445dp"
+        android:layout_marginRight="36dp"
+        android:gravity="left"
+        android:text="@string/thisVersionUpdateInfo"
+        android:textColor="@color/black"
+        android:textSize="10sp" />
+
+    <TextView
+        android:id="@+id/aboutActivityBeforeVersionNumText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginLeft="@dimen/marginNumber"
+        android:layout_marginRight="@dimen/marginNumber"
+        android:layout_marginBottom="100dp"
+        android:gravity="center_horizontal"
+        android:text="@string/beforeVersionNumber"
+        android:textColor="@color/black"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/aboutActivityAskForUpdateText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginLeft="@dimen/marginNumber"
+        android:layout_marginRight="@dimen/marginNumber"
+        android:layout_marginBottom="48dp"
+        android:textSize="8sp"
+        android:gravity="center"
+        android:text="@string/aboutActivityKuAnText"
+        android:textColor="@color/black" />
+
+    <TextView
+        android:id="@+id/aboutActivityStudioText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/studio_name"
+        android:textSize="8sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_alignParentBottom="true"
+        android:layout_marginLeft="@dimen/marginNumber"
+        android:layout_marginRight="@dimen/marginNumber"
+        android:layout_marginBottom="32dp"/>
+
+    <TextView
+        android:id="@+id/aboutActivityVersionText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/startActivityVersionText"
+        android:textSize="8sp"
+        android:gravity="center"
+        android:layout_alignParentBottom="true"
+        android:layout_marginLeft="@dimen/marginNumber"
+        android:layout_marginRight="@dimen/marginNumber"
+        android:layout_marginBottom="@dimen/marginNumber"/>
+
+</RelativeLayout>

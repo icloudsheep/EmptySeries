@@ -1,0 +1,25 @@
+<resources>
+    <!-- app -->
+    <string name="app_name">EmptyCarbon</string>
+    <string name="app_chinese_name">碳迹</string>
+    <string name="app_version">V1.0</string>
+    <string name="app_log">
+        \n
+    </string>
+    <string name="app_logs">
+        1.0
+        0.3 E Test
+        0.2 Beta
+        0.1 Alpha
+    </string>
+    <!-- layout -->
+    <!-- toolbar_main_top -->
+    <!-- toolbar_main_bottom -->
+    <string name="toolbar_main_bottom_image_text_1">见闻</string>
+    <string name="toolbar_main_bottom_image_text_2">记录</string>
+    <string name="toolbar_main_bottom_image_text_3">我的</string>
+    <!-- mainActivity -->
+    <string name="main_activity_news_topic">见闻</string>
+    <string name="main_activity_logs_topic">记录</string>
+    <string name="main_activity_mine_topic">我的</string>
+</resources>

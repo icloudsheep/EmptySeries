@@ -1,0 +1,21 @@
+1:url1:
+http://dxx.ahyouth.org.cn/api/peopleRankStage?table_name=reason_stage
+3:url2:
+&level1=
+5:url3:
+&level2=
+7:url4:
+&level3=
+9:url5:
+&level4=
+11:url_num: 145 12季3期 161-10
+161
+13:url_level1:
+直属高校
+15:url_level2:
+安徽理工大学
+17:url_level3:
+计算机科学与工程学院
+19:url_level4:
+计算机科学与技术21-6班团支部
+:)

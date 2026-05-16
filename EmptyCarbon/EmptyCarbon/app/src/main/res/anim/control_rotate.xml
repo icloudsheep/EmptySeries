@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android">
+    <rotate
+        android:fromDegrees="0"
+        android:toDegrees="359"
+        android:pivotY="50%"
+        android:pivotX="50%"
+        android:repeatCount="-1"
+        android:duration="@integer/control_rotate_rotate_duration"
+        />
+    <alpha
+        android:fromAlpha="0.5"
+        android:toAlpha="0.3"
+        android:duration="@integer/control_rotate_alpha_duration"
+        />
+</set>

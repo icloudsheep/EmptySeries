@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 四周(5层shape) -->
+    <item>
+        <shape android:shape="rectangle">
+            <padding
+                android:bottom="@dimen/button_blur_padding_bottom"
+                android:left="@dimen/button_blur_padding_left"
+                android:right="@dimen/button_blur_padding_right"
+                android:top="@dimen/button_blur_padding_top" />
+            <solid android:color="@color/button_blur_solid_color_1" />
+            <corners android:radius="30dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <padding
+                android:bottom="@dimen/button_blur_padding_bottom"
+                android:left="@dimen/button_blur_padding_left"
+                android:right="@dimen/button_blur_padding_right"
+                android:top="@dimen/button_blur_padding_top" />
+            <solid android:color="@color/button_blur_solid_color_2" />
+            <corners android:radius="30dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <padding
+                android:bottom="@dimen/button_blur_padding_bottom"
+                android:left="@dimen/button_blur_padding_left"
+                android:right="@dimen/button_blur_padding_right"
+                android:top="@dimen/button_blur_padding_top" />
+            <solid android:color="@color/button_blur_solid_color_3" />
+            <corners android:radius="30dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <padding
+                android:bottom="@dimen/button_blur_padding_bottom"
+                android:left="@dimen/button_blur_padding_left"
+                android:right="@dimen/button_blur_padding_right"
+                android:top="@dimen/button_blur_padding_top" />
+            <solid android:color="@color/button_blur_solid_color_4" />
+            <corners android:radius="30dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <padding
+                android:bottom="@dimen/button_blur_padding_bottom"
+                android:left="@dimen/button_blur_padding_left"
+                android:right="@dimen/button_blur_padding_right"
+                android:top="@dimen/button_blur_padding_top" />
+            <solid android:color="@color/button_blur_solid_color_5" />
+            <corners android:radius="30dp" />
+        </shape>
+    </item>
+
+    <!-- 中心背景 -->
+    <item>
+        <shape
+            android:shape="rectangle"
+            android:useLevel="false">
+            <!-- 实心 -->
+            <solid
+                android:color="@color/button_blur_solid_color_top" />
+            <corners
+                android:radius="30dp" />
+            <padding
+                android:bottom="@dimen/button_blur_padding_bottom"
+                android:left="@dimen/button_blur_padding_left"
+                android:right="@dimen/button_blur_padding_right"
+                android:top="@dimen/button_blur_padding_top" />
+        </shape>
+    </item>
+</layer-list>

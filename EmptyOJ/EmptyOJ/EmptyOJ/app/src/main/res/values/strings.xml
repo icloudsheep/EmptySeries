@@ -1,0 +1,143 @@
+<resources>
+    <!--请确保以下两行在Release时正确-->
+    <string name="foreServiceUpdateTest">false</string>
+    <string name="staterActivityTest">false</string>
+    <string name="startActivityVersionText">0.1.2.0 Preview 内测</string>
+
+    <!--Main-->
+    <string name="app_name">EmptyOJ</string>
+    <string name="studio_name">Dires Studio</string>
+    <string name="mainActivityOJUpdateTopic">遍历OJ-查询新增</string>
+    <string name="mainActivityOJListTopic">所有OJ-信息简表</string>
+    <string name="mainActivityTv1_text">提醒方案-OJ</string>
+    <string name="mainActivitySc1_text">启用</string>
+
+    <string name="mainActivitySwitchChangeInfo">[MainActivity] Switch变更</string>
+    <string name="mainActivityReadyInfo">[MainActivity] 主活动初始化</string>
+
+    <string name="recentTasksNullInfoTopic">暂时没有获取到OJ任务列表</string>
+    <string name="recentTasksNullInfoText">请尝试手动更新或等待程序自动刷新</string>
+    <string name="recentTasksNullMatchInfoTopic">此过滤词下无匹配内容或OJ任务列表未更新</string>
+    <string name="recentTasksNullMatchInfoText">请尝试更新过滤词或者手动刷新OJ列表或等待程序自动刷新</string>
+
+    <!--ForegroundService-->
+    <string name="foreServiceNotificationTitle">EmptyOJ - 正在运行</string>
+    <string name="foreServiceNotificationText">正在启动前台Service</string>
+    <string name="foreServiceImportantNotificTitle">EmptyOJ - OJ更新提醒</string>
+    <string name="foreServiceImportantNotificText">新的OJ题目已就位</string>
+    <string name="foreServiceTopicNotificTitle">EmptyOJ - 正在运行</string>
+    <string name="foreServiceTopicNotificOffText">但未在运行刷新程序</string>
+    <string name="foreServiceTopicNotificOnText_1">已刷新</string>
+    <string name="foreServiceTopicNotificOnText_2">次</string>
+    <string name="foreServiceImportantNotifiDescription">默认通道</string>
+    <string name="foreServiceOngoingNotifiDescription">常驻通道</string>
+    <string name="foreServiceUrl">http://114.55.147.180/contest.php</string>
+
+    <string name="foregroundReadyInfo">[ForegroundService] 前台服务初始化</string>
+    <string name="foregroundImportantNotificInfo">[ForegroundService] 重要推送</string>
+    <string name="foregroundGetOralHtmlError">[ForegroundService] 获取网页源代码失败</string>
+
+    <!--StartActivity-->
+    <string name="startActivityText">EmptyOJ</string>
+    <string name="startActivityDownInfo">Dires Studio</string>
+
+    <string name="startActivityReadyInfo">[StartActivity] 开始活动初始化</string>
+    <string name="startActivityFinishInfo">[StartActivity] 开始活动结束</string>
+
+    <!--AboutActivity-->
+    <string name="aboutActivityBarTitle">关于</string>
+    <string name="aboutActivityCoderName">\n昵称: icloudsheep\n个人博客: blog.icloudsheep.top</string>
+    <string name="aboutActivityUpdateInfoTitle">更新内容</string>
+    <string name="aboutActivityKuAnText">软件更新 请前往【开发者博客】</string>
+    <!--
+    有朝一日
+    <string name="aboutActivityKuAnText">软件更新 请前往【酷安】</string>
+    -->
+
+    <string name="aboutActivityDream_1">昵称: 天天向上</string>
+    <string name="aboutActivityDream_2">昵称: 从前慢</string>
+    <string name="aboutActivityDream_3">昵称: Encounter</string>
+    <string name="aboutActivityDream_4">昵称: 早间松露</string>
+    <string name="aboutActivityDream_5">昵称: .</string>
+
+    <!--ListActivity-->
+    <string name="ListActivityGotoCodeText">正则所获内容</string>
+    <string name="ListActivityGotoWebText">在线浏览OJ</string>
+    <string name="ListActivityGotoFilterText">修改过滤器设定</string>
+    <string name="ListActivityGotoSetText">更改配置文件 (Alpha)</string>
+    <string name="ListActivityGotoLogText">浏览日志</string>
+    <string name="ListActivityGotoPolicyText">隐私政策</string>
+    <string name="ListActivityGotoDataText">数据</string>
+    <string name="ListActivityGotoDonateText">捐赠</string>
+    <string name="ListActivityGotoAboutText">关于</string>
+
+    <!--WebActivity-->
+    <string name="webActivityBarTitle">网络</string>
+
+    <!--LogActivity-->
+    <string name="logActivityBarTitle">日志</string>
+
+    <!--CodeActivity-->
+    <string name="codeActivityDownloadError">[CodeActivity] 获取网页源代码失败</string>
+
+    <!--SetActivity-->
+    <string name="setActivityBarTitle">配置</string>
+
+    <!--PolicyActivity-->
+    <string name="policyActivityBarTitle">政策</string>
+
+    <!--DonateActivity-->
+    <string name="donateActivityBarTitle">捐赠</string>
+
+    <!--DataActivity-->
+    <string name="dataActivityBarTitle">数据</string>
+
+    <!--FilterActivity-->
+    <string name="filterActivityBarTitle">过滤</string>
+    <string name="filterActivitySwitchTopic">OJ题目标题过滤器</string>
+    <string name="filterActivitySwitchText">为OJ上线通知启用</string>
+    <string name="filterActivitySwitchForTasksText">为主页OJ任务列表启用</string>
+    <string name="filterActivitySwitchTopic_2">过滤器关键句(&lt;=30)</string>
+    <string name="filterActivityEditHint">输入一行关键句(eg.计算机4/5/6)</string>
+    <string name="filterActivityEditEmptyHint">关键句不可为空</string>
+    <string name="filterActivitySmallTopicTextText">依据过滤规则得到的字符串</string>
+
+    <!--About - 版本更新内容-->
+    <string name="thisVersionUpdateInfo">0.1.2.0 Preview Build.2022011901\n\n1.更新关于窗体\n\n近期重要更新\n\n1.新增数据窗体\n2.更新用户隐私协议\n3.整合关于窗体: 新增梦想赞助商\n4.新增首次使用软件指引\n5.新增隐私协议窗体\n6.主页OJ列表新增跳转至排名按钮</string>
+    <string name="beforeVersionUpdateInfo">
+        0.1.1.2 Beta Build.2021122401\n\n1.新增数据窗体\n\n近期重要更新\n\n1.更新用户隐私协议\n\n1.整合关于窗体: 新增梦想赞助商\n2.新增首次使用软件指引\n3.新增隐私协议窗体\n4.主页OJ列表新增跳转至排名按钮
+        0.1.1.1 Beta Build.2021121901\n\n1.更新用户隐私协议
+        0.1.1.0 Beta Build.2021121801\n\n1.整合关于窗体: 新增梦想赞助商\n2.新增首次使用软件指引\n3.新增隐私协议窗体\n4.主页OJ列表新增跳转至排名按钮
+        0.1.0.4 Alpha-Coolapk\nBuild.2021121601\n小范围测试\n\n1.扩充主页OJ列表\n2.完善配置活动(SetActivity)\n3.部分文案变更\n4.更新关于活动(AboutActivity)
+        0.1.0.3 Alpha-Coolapk\n小范围测试\n1.更改部分文本\n2.新增主页OJ任务列表\n3.新增过滤活动(FilterActivity)\n4.新增配置活动(SetActivity)
+        0.1.0.2 Alpha\n内部测试\n1.新增日志活动(LogActivity)\n2.修改网络活动(WebActivity)\n3.修复所有OJ活动(CodeActivity)无网络时发生闪退的问题\n
+        0.1.0.1 Alpha\n内部测试\n1.修改部分文本\n2.优化列表活动(ListActivity)\n3.新增网络活动(WebActivity)\n4.新增关于活动(AboutActivity)\n
+        0.1.0.0 Alpha\n内部测试\n软件最初版本</string>
+    <string name="beforeVersionNumber">过往的版本\n0.1.0.0 Alpha\n0.1.0.1 Alpha\n0.1.0.2 Alpha\n0.1.0.3 Alpha-Coolapk\n0.1.0.4 Alpha-Coolapk</string>
+
+    <!--IO Safety-->
+    <string name="IOSafetyLogTxtInfo">[IO] log.txt存在</string>
+    <string name="IOSafetyLogTxtWarning">[IO] 创建log.txt</string>
+    <string name="IOSafetyLogTxtError">[IO] 创建log.txt失败</string>
+
+    <string name="IOSafetySwitchConfigTxtInfo">[IO] mainSwitchConfig.txt存在</string>
+    <string name="IOSafetySwitchConfigTxtWarning">[IO] 创建mainSwitchConfig.txt</string>
+    <string name="IOSafetySwitchConfigTxtError">[IO] 创建mainSwitchConfig.txt失败</string>
+
+    <string name="IOSafetyFilterSwitchTxtInfo">[IO] filterSwitch.txt存在</string>
+    <string name="IOSafetyFilterSwitchTxtWarning">[IO] 创建filterSwitch.txt</string>
+    <string name="IOSafetyFilterSwitchTxtError">[IO] 创建filterSwitch.txt失败</string>
+
+    <string name="IOSafetyFilterRuleTxtInfo">[IO] filterRule.txt存在</string>
+    <string name="IOSafetyFilterRuleTxtWarning">[IO] 创建filterRule.txt</string>
+    <string name="IOSafetyFilterRuleTxtError">[IO] 创建filterRule.txt失败</string>
+
+    <string name="IOSafetySetFile_AUSTOJ_TxtInfo">[IO] setFile_AUSTOJ.txt存在</string>
+    <string name="IOSafetySetFile_AUSTOJ_TxtWarning">[IO] 创建setFile_AUSTOJ.txt</string>
+    <string name="IOSafetySetFile_AUSTOJ_TxtError">[IO] 创建setFile_AUSTOJ.txt失败</string>
+
+    <string name="IOSafetyUseNumberTxtInfo">[IO] useNumber.txt存在</string>
+    <string name="IOSafetyUseNumberTxtWarning">[IO] 创建useNumber.txt</string>
+    <string name="IOSafetyUseNumberTxtError">[IO] 创建useNumber.txt失败</string>
+
+</resources>

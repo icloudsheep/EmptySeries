@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/search_edit_height"
+    android:layout_marginTop="16dp"
+    android:layout_marginStart="16dp"
+    android:layout_marginEnd="16dp"
+    android:layout_marginBottom="0dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/button_blur"/>
+
+    <ImageView
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_marginStart="15dp"
+        android:layout_marginTop="15dp"
+        android:background="@drawable/button_blur"
+        android:padding="17dp"
+        android:src="@mipmap/search_color" />
+
+    <ImageView
+        android:id="@+id/search_edit_enter"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="15dp"
+        android:layout_marginEnd="15dp"
+        android:src="@mipmap/yes"
+        android:background="@drawable/button_search_blur" />
+
+    <EditText
+        android:id="@+id/search_edit_edit"
+        android:layout_width="999dp"
+        android:layout_height="30dp"
+        android:layout_marginStart="75dp"
+        android:layout_marginTop="25dp"
+        android:layout_marginEnd="75dp"
+        android:background="@drawable/button_round"
+        android:hint="在此键入要搜索的内容"
+        android:maxLength="10"
+        android:maxLines="1"
+        android:textSize="12sp" />
+
+</RelativeLayout>

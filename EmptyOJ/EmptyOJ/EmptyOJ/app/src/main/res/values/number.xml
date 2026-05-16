@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="marginNumber">16dp</dimen>
+    <dimen name="marginLessNumber">12dp</dimen>
+    <dimen name="defaultBarHeight">56dp</dimen>
+    <dimen name="defaultBarTextSize">22sp</dimen>
+    <dimen name="defaultBarImageViewWidth">32dp</dimen>
+    <dimen name="defaultBarTextViewTextSize">20sp</dimen>
+    <dimen name="defaultBarTextViewLessTextSize">8sp</dimen>
+    <dimen name="mainActivityTv1_textSize">20dp</dimen>
+
+    <dimen name="recentOJTasksHeight">100dp</dimen>
+
+    <integer name="control_rotate_duration">8000</integer>
+    <integer name="control_appear_duration">2000</integer>
+    <integer name="animation_duration">300</integer>
+
+    <dimen name="listButtonLayoutHeight">60dp</dimen>
+</resources>

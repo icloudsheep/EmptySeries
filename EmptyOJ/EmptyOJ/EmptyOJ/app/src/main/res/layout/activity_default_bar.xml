@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/defaultBarHeight">
+
+    <ImageView
+        android:id="@+id/defaultBarBackIv"
+        android:layout_width="34dp"
+        android:layout_height="37dp"
+        android:layout_gravity="left|center"
+        android:layout_marginLeft="@dimen/marginNumber"
+        android:layout_marginTop="@dimen/marginLessNumber"
+        android:layout_marginBottom="11dp"
+        android:src="@mipmap/back" />
+
+    <TextView
+        android:id="@+id/defaultBarTopicTv"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_margin="@dimen/marginLessNumber"
+        android:text="势力势力示例"
+        android:gravity="top|center"
+        android:textAlignment="center"
+        android:textColor="@color/black"
+        android:textSize="@dimen/defaultBarTextViewTextSize"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_margin="@dimen/marginLessNumber"
+        android:text="@string/studio_name"
+        android:gravity="bottom|center"
+        android:textAlignment="center"
+        android:textSize="@dimen/defaultBarTextViewLessTextSize"/>
+
+    <ImageView
+        android:id="@+id/defaultBarRefreshIv"
+        android:layout_width="@dimen/defaultBarImageViewWidth"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/marginLessNumber"
+        android:layout_marginBottom="@dimen/marginLessNumber"
+        android:layout_marginRight="65dp"
+        android:src="@mipmap/barrefresh"
+        android:layout_gravity="right|center"/>
+
+    <ImageView
+        android:id="@+id/defaultBarListIv"
+        android:layout_width="@dimen/defaultBarImageViewWidth"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/marginLessNumber"
+        android:layout_marginBottom="@dimen/marginLessNumber"
+        android:layout_marginRight="@dimen/marginNumber"
+        android:src="@mipmap/unordered_list"
+        android:layout_gravity="right|center"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/devide_line"
+        android:layout_gravity="bottom"/>
+
+
+</FrameLayout>

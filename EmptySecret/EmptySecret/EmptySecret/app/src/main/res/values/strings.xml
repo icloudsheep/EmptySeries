@@ -1,0 +1,89 @@
+<resources>
+
+    <!-- 主文字 -->
+    <string name="app_name">EmptySecret</string>
+    <string name="appFullName">EmptySecret Ver 0.0.1.0 EarlyTest</string>
+    <string name="appStudioName">Dires Studio</string>
+
+    <string name="changeLogText">
+        EmptySecret Ver 0.0.1.0 EarlyTest\n\n
+            新增"更多"窗体(AppListActivity)\n
+            新增"关于"窗体(AboutActivity)\n
+            新增加解密错误处理类(DiresEmptySecretException)\n
+            修复密文格式错误时造成Activity闪退的问题\n
+            现在支持密钥正确性识别！\n
+            现在填入密文时支持自动预处理！\n
+            现在安装包已被签名！\n
+    </string>
+
+    <string name="oldChangeLogText">
+        EmptySecret Ver 0.0.1.0 EarlyTest
+            新增"更多"窗体(AppListActivity)
+            新增"关于"窗体(AboutActivity)
+            新增加解密错误处理类(DiresEmptySecretException)
+            修复密文格式错误时造成Activity闪退的问题
+            现在支持密钥正确性识别！
+            现在填入密文时支持自动预处理！
+            现在安装包已被签名！
+
+        EmptySecret Ver 0.0.0.2 UEarlyTest
+            软件第一次对外公布
+    </string>
+
+    <!-- ToolTopicBar -->
+    <string name="toolTopicBarDefalutText">- EmptySecret</string>
+
+    <!-- StartActivity -->
+    <string name="startActivityMainTopic">EmptySecret</string>
+
+    <!-- MainActivity -->
+    <string name="mainActivityTopicText">主页</string>
+    <string name="mainActivityLockTopic">使用不同算法加密</string>
+    <string name="mainActivityUnLockTopic">使用不同算法解密</string>
+    <string name="mainActivityLockText">访问本软件提供的加密方式列表\n请点击右侧按钮</string>
+    <string name="mainActivityUnLockText">访问本软件提供的解密方式列表\n请点击右侧按钮</string>
+
+    <!-- AppListActivity -->
+    <string name="appListActivityTopicText">更多</string>
+    <string name="appListActivityAboutTopic">关于</string>
+    <string name="appListActivityAboutText">访问本软件相关信息</string>
+    
+    <!-- AboutActivity -->
+    <string name="aboutActivityTopicText">关于</string>
+
+    <!-- LockActivity -->
+    <string name="lockActivityTopicText">自由字典加密</string>
+
+    <!-- BasicLockActivity -->
+    <string name="basicLockActivityTopicText">固定字典加密</string>
+
+    <!-- LockListActivity -->
+    <string name="lockListActivityTopicText">选择加密方式</string>
+    <string name="lockListActivityBasicLockTopic">固定字典(BasicLock)</string>
+    <string name="lockListActivityBasicLockText">字典对应方式固定\n字典所有人公用 图一乐</string>
+    <string name="lockListActivityRandomLockTopic">自由字典(RandomLock)</string>
+    <string name="lockListActivityRandomLockText">字典对应方式未知\n字典由密钥(RandomSeed)确定 可以用</string>
+
+    <!-- UnLockActivity -->
+    <string name="UnLockActivityTopicText">自由字典解密</string>
+
+    <!-- BasicUnLockActivity -->
+    <string name="basicUnLockActivityTopicText">固定字典解密</string>
+
+    <!-- UnLockListActivity -->
+    <string name="UnLockListActivityTopicText">选择解密方式</string>
+    <string name="UnLockListActivityBasicUnLockTopic">固定字典(BasicUnLock)</string>
+    <string name="UnLockListActivityBasicUnLockText">如果你没有密钥的话\n不妨来这里试一试 图一乐</string>
+    <string name="UnLockListActivityRandomUnLockTopic">自由字典(RandomUnLock)</string>
+    <string name="UnLockListActivityRandomUnLockText">带着你的密钥和密文\n来到这里 解开秘密</string>
+    <string name="title_activity_about">AboutActivity</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+
+    <string name="hello_first_fragment">Hello first fragment</string>
+    <string name="hello_second_fragment">Hello second fragment. Arg: %1$s</string>
+
+</resources>

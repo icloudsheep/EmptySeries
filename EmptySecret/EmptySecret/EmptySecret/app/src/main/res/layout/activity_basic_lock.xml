@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/mainThemeColor"
+    tools:context=".BasicLockActivity">
+
+    <include layout="@layout/tool_topic_bar"/>
+
+    <TextView
+        android:id="@+id/basicLockActivityInputBack"
+        android:layout_width="match_parent"
+        android:layout_height="160dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="80dp"
+        android:layout_marginEnd="16dp"
+        android:background="@drawable/edit"
+        android:gravity="center_horizontal"
+        android:text=""
+        android:textSize="12sp" />
+
+    <EditText
+        android:id="@+id/basicLockActivityInputEdit"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignStart="@+id/basicLockActivityInputBack"
+        android:layout_alignTop="@+id/basicLockActivityInputBack"
+        android:layout_alignEnd="@+id/basicLockActivityInputBack"
+        android:layout_alignBottom="@+id/basicLockActivityInputBack"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/edit_least"
+        android:gravity="top"
+        android:hint="键入待加密信息"
+        android:maxLength="5000"
+        android:maxLines="50"
+        android:singleLine="false"
+        android:textSize="12sp" />
+
+    <ImageView
+        android:id="@+id/basicLockActivityStartImage"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="250dp"
+        android:src="@mipmap/down" />
+
+    <TextView
+        android:id="@+id/basicLockActivityOutputBack"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="295dp"
+        android:layout_marginEnd="16dp"
+        android:background="@drawable/edit"
+        android:gravity="center_horizontal"
+        android:text=""
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/basicLockActivityOutputText"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scrollbars="vertical"
+        android:layout_alignStart="@+id/basicLockActivityOutputBack"
+        android:layout_alignTop="@+id/basicLockActivityOutputBack"
+        android:layout_alignEnd="@+id/basicLockActivityOutputBack"
+        android:layout_alignBottom="@+id/basicLockActivityOutputBack"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/edit_least"
+        android:gravity="top"
+        android:singleLine="false"
+        android:textSize="12sp" />
+
+    <ImageView
+        android:id="@+id/basicLockActivityCopyImage"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="510dp"
+        android:src="@mipmap/copy" />
+    
+</RelativeLayout>

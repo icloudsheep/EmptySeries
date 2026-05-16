@@ -1,0 +1,60 @@
+<resources>
+
+    <!-- app -->
+    <string name="app_name">EmptyCarbon</string>
+    <string name="app_chinese_name">碳迹</string>
+    <string name="app_version">1.0 rev2022091401</string>
+    <string name="app_log">
+        \n
+        优化隐私协议\n
+        提高用户体验\n
+        修复部分文本问题\n
+        新增协议链接\n
+    </string>
+    <string name="app_logs">
+        1.0 rev2022091401
+        优化隐私协议
+        提高用户体验
+        修复部分文本问题
+        新增协议链接
+
+        1.0 rev2022090801
+        修改软件网络资源位置
+        修改部分文字资源
+        修改部分GUI
+
+        1.0 rev2022040901
+        稍稍优化软件人性度
+        小小优化部分 GUI 细节
+        微小优化我的(MineFragment)
+        中等优化网络(WebActivity)
+        修复无网络状态下第一次启动卡启动页面的问题
+
+        0.3 E Test
+        优化部分界面字体大小
+        优化"见闻"加载速度
+        新增开始(StartActivity)
+        新增协议(StarterActivity)
+
+        0.2 Beta
+        新增关于(AccountActivity)
+        新增搜索(SearchActivity)
+
+        0.1 Alpha
+        软件诞生
+    </string>
+
+    <!-- layout -->
+    <!-- toolbar_main_top -->
+
+    <!-- toolbar_main_bottom -->
+    <string name="toolbar_main_bottom_image_text_1">见闻</string>
+    <string name="toolbar_main_bottom_image_text_2">记录</string>
+    <string name="toolbar_main_bottom_image_text_3">我的</string>
+
+    <!-- mainActivity -->
+    <string name="main_activity_news_topic">见闻</string>
+    <string name="main_activity_logs_topic">记录</string>
+    <string name="main_activity_mine_topic">我的</string>
+
+</resources>

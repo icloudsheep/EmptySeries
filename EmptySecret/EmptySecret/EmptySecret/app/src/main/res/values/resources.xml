@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- edit.xml / edit_less.xml -->
+    <dimen name="editXmlRadius">10dp</dimen>
+    <dimen name="editLessXmlRadius">6dp</dimen>
+    <dimen name="roundXmlRadius">999dp</dimen>
+
+    <dimen name="editXmlStrokeWidth">2dp</dimen>
+    <dimen name="editLessXmlStrokeWidth">2dp</dimen>
+    <dimen name="roundXmlStrokeWidth">2dp</dimen>
+
+    <color name="editXmlStrokeColor">#FF000000</color>
+    <color name="editLessXmlStrokeColor">#00A8A8A8</color>
+    <color name="roundXmlStrokeColor">#FF000000</color>
+
+    <color name="editXmlSolidColor">#FFFFFFFF</color>
+    <color name="editLessXmlSolidColor">#FFEDEDED</color>
+    <color name="roundXmlSolidColor">#00000000</color>
+
+    <!-- 顶部工具栏 -->
+    <dimen name="toolTopicBarHeight">50dp</dimen>
+    <dimen name="toolTopicBarMargin">16dp</dimen>
+    <dimen name="toolTopicBarBackImageWidth">40dp</dimen>
+
+    <!-- BaseActivity -->
+    <integer name="toolTopicBarImageAnimationDuration">1000</integer>
+
+    <!-- StartActivity -->
+    <integer name="startActivityRandomMinBound">1000</integer>
+    <integer name="startActivityRandomBound">2000</integer>
+    <integer name="startActivityRandomEmAnimationBound">1000</integer>
+    <integer name="startActivityRandomEmAnimationMinBound">3000</integer>
+    <dimen name="startActivityMarginTop">16dp</dimen>
+
+    <!-- MainActivity -->
+    <dimen name="mainActivityTopMargin">16dp</dimen>
+    <dimen name="mainActivityBottomMargin">16dp</dimen>
+    <dimen name="mainActivityStartMargin">16dp</dimen>
+    <dimen name="mainActivityEndMargin">16dp</dimen>
+    
+    <!-- AppListActivity -->
+    <dimen name="appListActivityTopMargin">16dp</dimen>
+    <dimen name="appListActivityBottomMargin">16dp</dimen>
+    <dimen name="appListActivityStartMargin">16dp</dimen>
+    <dimen name="appListActivityEndMargin">16dp</dimen>
+    
+    <!-- AboutActivity -->
+    <dimen name="aboutActivityTopMargin">16dp</dimen>
+    <dimen name="aboutActivityBottomMargin">16dp</dimen>
+    <dimen name="aboutActivityStartMargin">16dp</dimen>
+    <dimen name="aboutActivityEndMargin">16dp</dimen>
+    
+    <!-- LockActivity -->
+
+
+    <!-- LockListActivity -->
+    <dimen name="lockListActivityStartMargin">16dp</dimen>
+    <dimen name="lockListActivityEndMargin">16dp</dimen>
+
+    <!-- UnLockActivity -->
+
+
+    <!-- UnLockListActivity -->
+    <dimen name="UnLockListActivityStartMargin">16dp</dimen>
+    <dimen name="UnLockListActivityEndMargin">16dp</dimen>
+
+</resources>

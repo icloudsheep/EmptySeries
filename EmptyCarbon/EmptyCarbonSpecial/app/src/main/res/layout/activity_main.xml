@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:background="@color/app_second_theme_color">
+    <androidx.fragment.app.FragmentContainerView
+        android:layout_marginTop="@dimen/toolbar_main_top_height"
+        android:layout_marginBottom="@dimen/toolbar_main_bottom_height"
+        android:id="@+id/main_activity_fragment_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:name="com.dires.emptycarbon.NewsFragment"/>
+    <include layout="@layout/toolbar_main_top" />
+    <include layout="@layout/toolbar_main_bottom"/>
+    <include layout="@layout/toolbar_main_devide"
+        android:layout_marginBottom="@dimen/toolbar_main_bottom_height"
+        android:layout_height="1dp"
+        android:layout_width="match_parent"
+        android:layout_alignParentBottom="true"/>
+</RelativeLayout>

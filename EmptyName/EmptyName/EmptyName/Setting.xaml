@@ -1,0 +1,34 @@
+﻿<Window x:Name="settingWindowWindow"
+        x:Class="EmptyName.Setting"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:EmptyName"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="490" Width="840" ShowInTaskbar="False" AllowsTransparency="True" WindowStyle="None" Background="Transparent" WindowStartupLocation="CenterOwner" Loaded="settingWindowWindow_Loaded">
+    <Grid>
+
+        <!--窗体结构代码-->
+
+        <Border Margin="20, 20, 20, 20" CornerRadius="10" BorderThickness="1" Background="White" BorderBrush="Black"/>
+        <Border VerticalAlignment="Top" Margin="21,21,21,0" CornerRadius="9" BorderThickness="1" Background="#FFCFE7FF" BorderBrush="#FF9F9F9F" Height="29">
+            <Label x:Name="topicLabel" FontSize="14" Width="800" Content="Dires EmptyName - Setting" HorizontalAlignment="Stretch" VerticalAlignment="Top" Margin="0,0,0,0" HorizontalContentAlignment="Center" FontWeight="Bold" FontFamily="Agency FB"/>
+        </Border>
+        <Label Margin="795,25,31,0" VerticalContentAlignment="Center" HorizontalContentAlignment="Center" VerticalAlignment="Top" Content="/" FontSize="8" Height="19" FontWeight="Bold" FontFamily="Agency FB"/>
+        <Border x:Name="closeButtonBorder" BorderBrush="#FF9F9F9F" Background="#33FF0000" BorderThickness="1" Height="16" Margin="0,27,30,0" CornerRadius="10" VerticalAlignment="Top" HorizontalAlignment="Right" Width="16" MouseUp="closeButtonBorder_MouseUp"/>
+
+        <!--主控件代码-->
+
+        <Label Content="名单设定 - nameAll.txt" Margin="26,59,0,404" HorizontalAlignment="Left" Width="255"/>
+        <TextBox x:Name="nameAllChangeTextBox" Margin="30,88,0,30" AcceptsReturn="True" TextWrapping="Wrap" MaxLines="100" BorderBrush="Black" HorizontalAlignment="Left" Width="257" TextChanged="nameAllChangeTextBox_TextChanged"/>
+
+        <Label Content="高级设定 - pyConfig.txt" Margin="311,59,0,401" HorizontalAlignment="Left" Width="255"/>
+        <TextBox x:Name="pyConfigChangeTextBox" Margin="315,88,0,30" TextWrapping="Wrap" BorderBrush="Black" HorizontalAlignment="Left" Width="257" TextChanged="pyConfigChangeTextBox_TextChanged"/>
+
+        <!--关于代码-->
+
+        <Label x:Name="ABOUT" Content="" Margin="585,90,30,30"/>
+
+    </Grid>
+</Window>

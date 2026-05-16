@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/account_author_height"
+    android:layout_margin="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:background="@drawable/button_blur"/>
+
+    <ImageView
+        android:layout_marginStart="15dp"
+        android:layout_centerVertical="true"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:background="@drawable/button_blur"
+        android:src="@mipmap/panda_complete" />
+
+    <TextView
+        android:layout_marginStart="66dp"
+        android:layout_width="match_parent"
+        android:layout_height="42dp"
+        android:gravity="bottom"
+        android:text="icloudsheep"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_marginStart="66dp"
+        android:layout_width="match_parent"
+        android:layout_marginTop="41dp"
+        android:layout_height="38dp"
+        android:gravity="top"
+        android:textSize="10sp"
+        android:text="开发者"/>
+
+</RelativeLayout>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".StartActivity">
+
+    <ImageView
+        android:id="@+id/start_activity_image_back"
+        android:layout_width="180dp"
+        android:layout_height="180dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="110dp"
+        android:background="@drawable/button_blur"
+        android:src="@mipmap/coda_round" />
+
+    <ImageView
+        android:id="@+id/start_activity_image"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="150dp"
+        android:src="@mipmap/panda_complete"
+        android:background="@drawable/button_blur" />
+
+    <TextView
+        android:id="@+id/start_activity_app_name"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="310dp"
+        android:gravity="center"
+        android:textColor="@color/black"
+        android:text="碳迹"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/start_activity_app_english_name"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="338dp"
+        android:gravity="center"
+        android:text="EmptyCarbon"
+        android:textSize="12sp" />
+
+    <TextView
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="26dp"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:textSize="12sp"
+        android:layout_marginTop="340dp"
+        android:text="Dires Studio"
+        android:gravity="center"/>
+
+    <TextView
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="0dp"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:textSize="12sp"
+        android:layout_marginTop="340dp"
+        android:text="@string/app_version"
+        android:gravity="center"/>
+
+</RelativeLayout>

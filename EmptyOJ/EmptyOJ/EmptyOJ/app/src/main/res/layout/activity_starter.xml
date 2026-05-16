@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".StarterActivity"
+    android:layout_margin="@dimen/marginNumber">
+
+    <ImageView
+        android:id="@+id/starterActivityIcon"
+        android:layout_marginTop="@dimen/marginNumber"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:src="@mipmap/icon"/>
+
+    <TextView
+        android:layout_marginTop="170dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:textSize="16sp"
+        android:text="欢迎使用"/>
+
+    <TextView
+        android:layout_marginTop="200dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:textSize="24sp"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:text="EmptyOJ"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_alignParentBottom="true"
+        android:textColor="@color/black"
+        android:layout_marginBottom="170dp"
+        android:text="我司致力于保护用户个人隐私安全\n应工信部要求，请认真阅读以下文件"/>
+
+    <TextView
+        android:id="@+id/starterActivityPolicy"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:gravity="center"
+        android:textColor="@color/linkColor"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="130dp"
+        android:text="《隐私协议》"/>
+
+    <Switch
+        android:id="@+id/starterActivitySwitch"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="85dp"
+        android:layout_centerInParent="true"
+        android:text="我已阅读并同意上述文件" />
+
+    <ImageView
+        android:id="@+id/starterActivityNext"
+        android:visibility="visible"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_centerInParent="true"
+        android:src="@mipmap/right"
+        android:layout_alignParentBottom="true"
+        android:layout_margin="@dimen/marginNumber"/>
+
+</RelativeLayout>

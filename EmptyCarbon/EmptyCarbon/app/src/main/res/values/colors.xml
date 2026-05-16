@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- app -->
+    <color name="app_main_theme_color">#FFFFFFFF</color>
+    <color name="app_second_theme_color">#FFF7F7F7</color>
+    <color name="app_devide_theme_color">#FFDFDFDF</color>
+    <color name="app_highlight_theme_color">#C1DFF7FF</color>
+    <color name="app_highlight_heavy_theme_color">#6ADAFF</color>
+    <color name="app_transparent_theme_color">#01000000</color>
+    <color name="app_link_theme_color">#FF3DACFF</color>
+
+    <!-- basic_color -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+
+    <!-- drawable -->
+    <!-- button_blur -->
+    <color name="button_blur_solid_color_1">#00CCCCCC</color>
+    <color name="button_blur_solid_color_2">#0FCCCCCC</color>
+    <color name="button_blur_solid_color_3">#10CCCCCC</color>
+    <color name="button_blur_solid_color_4">#20CCCCCC</color>
+    <color name="button_blur_solid_color_5">#40CCCCCC</color>
+    <color name="button_blur_solid_color_top">#ffffffff</color>
+
+    <!-- layout_blur -->
+    <color name="layout_blur_solid_color_1">#00CCCCCC</color>
+    <color name="layout_blur_solid_color_2">#0FCCCCCC</color>
+    <color name="layout_blur_solid_color_3">#10CCCCCC</color>
+    <color name="layout_blur_solid_color_4">#20CCCCCC</color>
+    <color name="layout_blur_solid_color_5">#40CCCCCC</color>
+    <color name="layout_blur_solid_color_top">#ffffffff</color>
+
+    <!-- logs_button_clear -->
+    <color name="logs_button_clear_solid_color">#94FF7C7C</color>
+
+    <!-- logs_button_enter -->
+    <color name="logs_button_enter_solid_color">#3B00E1FF</color>
+
+    <!-- logs_button_highlight -->
+    <color name="logs_button_highlight_solid_color">#72A6A6A6</color>
+    
+    <!-- layout -->
+    <!-- search_edit -->
+    <color name="search_edit_solid_color">#3B00E1FF</color>
+
+    <!-- logs_input_editor -->
+    <color name="logs_input_editor_info_color">#FF6E6E6E</color>
+    <color name="logs_input_editor_sign_color">#AB806423</color>
+
+    <!-- logs_diaplay -->
+    <color name="logs_display_highlight_color">#FFCEDCFF</color>
+
+    <!-- mine_diaplay -->
+    <color name="mine_display_highlight_color">#FFCCC58E</color>
+    <color name="mine_display_values_highlight_color">#FF887900</color>
+
+</resources>

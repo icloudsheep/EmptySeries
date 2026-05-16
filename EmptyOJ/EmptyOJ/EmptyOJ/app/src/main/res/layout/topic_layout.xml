@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="46dp"
+    android:paddingTop="@dimen/marginNumber"
+    android:paddingLeft="@dimen/marginNumber"
+    android:paddingRight="@dimen/marginNumber">
+
+    <ImageView
+        android:id="@+id/topicLayoutIv"
+        android:layout_width="30dp"
+        android:layout_height="match_parent"
+        android:src="@mipmap/oj"/>
+
+    <TextView
+        android:id="@+id/topicLayoutTv"
+        android:textColor="@color/mainActivityTopicColor"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_vertical"
+        android:textSize="@dimen/mainActivityTv1_textSize"
+        android:textStyle="bold"
+        android:layout_marginStart="@dimen/marginLessNumber"
+        android:text="势力失礼失礼"
+        tools:ignore="SpUsage" />
+
+</LinearLayout>

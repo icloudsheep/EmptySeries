@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/mainThemeColor"
+    tools:context=".LockListActivity">
+
+    <include layout="@layout/tool_topic_bar"/>
+
+    <!--Basiclock-->
+    <TextView
+        android:id="@+id/lockListActivityBasicLockBack"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:layout_marginStart="@dimen/lockListActivityStartMargin"
+        android:layout_marginTop="80dp"
+        android:layout_marginEnd="@dimen/lockListActivityEndMargin"
+        android:background="@drawable/edit"
+        android:gravity="center_horizontal"
+        android:text=""
+        android:textSize="12sp" />
+
+    <ImageView
+        android:id="@+id/lockListActivityBasicLockImage"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_alignStart="@+id/lockListActivityBasicLockBack"
+        android:layout_alignBottom="@+id/lockListActivityBasicLockBack"
+        android:layout_marginStart="11dp"
+        android:layout_marginBottom="45dp"
+        android:background="@drawable/round"
+        android:src="@mipmap/not" />
+
+    <ImageView
+        android:id="@+id/lockListActivityBasicLockLink"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_alignEnd="@+id/lockListActivityBasicLockBack"
+        android:layout_alignBottom="@+id/lockListActivityBasicLockBack"
+        android:layout_marginEnd="11dp"
+        android:layout_marginBottom="45dp"
+        android:background="@drawable/round"
+        android:src="@mipmap/link" />
+
+    <TextView
+        android:id="@+id/lockListActivityBasicLockTopic"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignStart="@+id/lockListActivityBasicLockBack"
+        android:layout_alignTop="@+id/lockListActivityBasicLockBack"
+        android:layout_alignEnd="@+id/lockListActivityBasicLockBack"
+        android:layout_alignBottom="@+id/lockListActivityBasicLockBack"
+        android:layout_marginStart="52dp"
+        android:layout_marginEnd="52dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="60dp"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:gravity="bottom"
+        android:textColor="@color/black"
+        android:text="@string/lockListActivityBasicLockTopic"/>
+
+    <TextView
+        android:id="@+id/lockListActivityBasicLockText"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignStart="@+id/lockListActivityBasicLockBack"
+        android:layout_alignTop="@+id/lockListActivityBasicLockBack"
+        android:layout_alignEnd="@+id/lockListActivityBasicLockBack"
+        android:layout_alignBottom="@+id/lockListActivityBasicLockBack"
+        android:layout_marginStart="52dp"
+        android:layout_marginTop="62dp"
+        android:layout_marginEnd="52dp"
+        android:layout_marginBottom="16dp"
+        android:textSize="12sp"
+        android:text="@string/lockListActivityBasicLockText" />
+
+    <!--Randomlock-->
+    <TextView
+        android:id="@+id/lockListActivityRandomLockBack"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:layout_marginStart="@dimen/lockListActivityStartMargin"
+        android:layout_marginTop="215dp"
+        android:layout_marginEnd="@dimen/lockListActivityEndMargin"
+        android:background="@drawable/edit"
+        android:gravity="center_horizontal"
+        android:text=""
+        android:textSize="12sp" />
+
+    <ImageView
+        android:id="@+id/lockListActivityRandomLockImage"
+        android:background="@drawable/round"
+        android:layout_marginBottom="45dp"
+        android:layout_marginStart="11dp"
+        android:layout_alignBottom="@+id/lockListActivityRandomLockBack"
+        android:layout_alignStart="@+id/lockListActivityRandomLockBack"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:src="@mipmap/yes" />
+
+    <ImageView
+        android:id="@+id/lockListActivityRandomLockLink"
+        android:background="@drawable/round"
+        android:layout_marginBottom="45dp"
+        android:layout_marginEnd="11dp"
+        android:layout_alignBottom="@+id/lockListActivityRandomLockBack"
+        android:layout_alignEnd="@+id/lockListActivityRandomLockBack"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:src="@mipmap/link" />
+
+    <TextView
+        android:id="@+id/lockListActivityRandomLockTopic"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignStart="@+id/lockListActivityRandomLockBack"
+        android:layout_alignTop="@+id/lockListActivityRandomLockBack"
+        android:layout_alignEnd="@+id/lockListActivityRandomLockBack"
+        android:layout_alignBottom="@+id/lockListActivityRandomLockBack"
+        android:layout_marginStart="52dp"
+        android:layout_marginEnd="52dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="60dp"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:gravity="bottom"
+        android:textColor="@color/black"
+        android:text="@string/lockListActivityRandomLockTopic"/>
+
+    <TextView
+        android:id="@+id/lockListActivityRandomLockText"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignStart="@+id/lockListActivityRandomLockBack"
+        android:layout_alignTop="@+id/lockListActivityRandomLockBack"
+        android:layout_alignEnd="@+id/lockListActivityRandomLockBack"
+        android:layout_alignBottom="@+id/lockListActivityRandomLockBack"
+        android:layout_marginStart="52dp"
+        android:layout_marginTop="62dp"
+        android:layout_marginEnd="52dp"
+        android:layout_marginBottom="16dp"
+        android:textSize="12sp"
+        android:text="@string/lockListActivityRandomLockText" />
+
+</RelativeLayout>

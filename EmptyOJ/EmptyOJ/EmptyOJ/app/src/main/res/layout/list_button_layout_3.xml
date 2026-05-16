@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/listButtonLayoutHeight"
+    android:paddingLeft="@dimen/marginNumber"
+    android:paddingRight="@dimen/marginNumber"
+    android:paddingTop="@dimen/marginLessNumber"
+    android:paddingBottom="@dimen/marginLessNumber">
+
+    <ImageView
+        android:id="@+id/listButtonLayout_3_Iv"
+        android:layout_width="46dp"
+        android:layout_height="match_parent"
+        android:src="@mipmap/coda_complete"/>
+
+    <TextView
+        android:id="@+id/listButtonLayout_3_Tv"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:textSize="15dp"
+        android:textColor="@color/black"
+        android:layout_marginLeft="57dp"
+        android:text="111111111111111"
+        android:gravity="center"/>
+
+    <ImageView
+        android:id="@+id/listButtonLayoutButton_3_Iv"
+        android:layout_width="46dp"
+        android:layout_height="match_parent"
+        android:layout_alignParentRight="true"
+        android:src="@mipmap/right" />
+
+</RelativeLayout>

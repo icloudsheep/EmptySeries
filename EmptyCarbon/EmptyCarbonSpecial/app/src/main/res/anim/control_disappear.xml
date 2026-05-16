@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+    android:fillAfter="true">
+    <scale
+        android:pivotX="50%"
+        android:pivotY="50%"
+        android:fromXScale="@dimen/control_scale_fromX"
+        android:fromYScale="@dimen/control_scale_fromY"
+        android:toXScale="1.0"
+        android:toYScale="1.0"
+        android:duration="@integer/control_scale_duration"
+        />
+    <alpha
+        android:fromAlpha="1"
+        android:toAlpha="0"
+        android:duration="@integer/control_appear_duration"
+        />
+</set>

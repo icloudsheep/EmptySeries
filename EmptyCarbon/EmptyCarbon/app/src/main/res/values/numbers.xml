@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- drawable -->
+    <!-- button_blur -->
+    <dimen name="button_blur_radius">99999dp</dimen>
+    <dimen name="button_blur_padding_left">2dp</dimen>
+    <dimen name="button_blur_padding_right">2dp</dimen>
+    <dimen name="button_blur_padding_top">2dp</dimen>
+    <dimen name="button_blur_padding_bottom">2dp</dimen>
+
+    <!-- layout_blur -->
+    <dimen name="layout_blur_radius">20dp</dimen>
+    <dimen name="layout_blur_padding_left">2dp</dimen>
+    <dimen name="layout_blur_padding_right">2dp</dimen>
+    <dimen name="layout_blur_padding_top">2dp</dimen>
+    <dimen name="layout_blur_padding_bottom">2dp</dimen>
+    
+    <!-- layout -->
+    <!-- search_edit -->
+    <dimen name="search_edit_height">80dp</dimen>
+
+    <!-- account_author -->
+    <dimen name="account_author_height">80dp</dimen>
+
+    <!-- account_author -->
+    <dimen name="account_logs_height">200dp</dimen>
+
+    <!-- web_toolbar_top -->
+    <dimen name="web_toolbar_top_margin">0dp</dimen>
+    <dimen name="web_toolbar_top_view_margin_top">16dp</dimen>
+    <dimen name="web_toolbar_top_view_margin_bottom">16dp</dimen>
+    <dimen name="web_toolbar_top_view_margin_start">66dp</dimen>
+    <dimen name="web_toolbar_top_view_margin_end">116dp</dimen>
+    <dimen name="web_toolbar_top_height">64dp</dimen>
+    <dimen name="web_toolbar_top_topic_textsize">18sp</dimen>
+
+    <!-- toolbar_main_top -->
+    <dimen name="toolbar_main_top_margin">0dp</dimen>
+    <dimen name="toolbar_main_top_view_margin_top">20dp</dimen>
+    <dimen name="toolbar_main_top_view_margin_bottom">16dp</dimen>
+    <dimen name="toolbar_main_top_view_margin_start">16dp</dimen>
+    <dimen name="toolbar_main_top_view_margin_end">16dp</dimen>
+    <dimen name="toolbar_main_top_height">64dp</dimen>
+    <dimen name="toolbar_main_top_topic_textsize">18sp</dimen>
+
+    <!-- toolbar_main_bottom -->
+    <dimen name="toolbar_main_bottom_margin">0dp</dimen>
+    <dimen name="toolbar_main_bottom_height">72dp</dimen>
+    <dimen name="toolbar_main_bottom_image_padding">10dp</dimen>
+    <dimen name="toolbar_main_bottom_text_margin_bottom">13dp</dimen>
+    <dimen name="toolbar_main_bottom_text_textsize">12sp</dimen>
+    <dimen name="toolbar_main_bottom_image_margin_top">0dp</dimen>
+    <dimen name="toolbar_main_bottom_image_margin_bottom">16dp</dimen>
+    <dimen name="toolbar_main_bottom_back_margin_bottom">10dp</dimen>
+
+    <!-- news_text_and_image -->
+    <dimen name="news_text_and_image_height">250dp</dimen>
+    <dimen name="news_text_and_image_margin_top">16dp</dimen>
+    <dimen name="news_text_and_image_margin_bottom">0dp</dimen>
+    <dimen name="news_text_and_image_margin_start">16dp</dimen>
+    <dimen name="news_text_and_image_margin_end">16dp</dimen>
+    <dimen name="news_text_and_image_image_margin_top">2dp</dimen>
+    <dimen name="news_text_and_image_image_margin_start">2dp</dimen>
+    <dimen name="news_text_and_image_image_margin_end">2dp</dimen>
+    <dimen name="news_text_and_image_image_margin_bottom">2dp</dimen>
+
+    <!-- news_image -->
+    <dimen name="news_image_height">130dp</dimen>
+    <dimen name="news_image_margin_top">16dp</dimen>
+    <dimen name="news_image_margin_bottom">0dp</dimen>
+    <dimen name="news_image_margin_start">16dp</dimen>
+    <dimen name="news_image_margin_end">16dp</dimen>
+    <dimen name="news_image_image_margin_top">2dp</dimen>
+    <dimen name="news_image_image_margin_start">2dp</dimen>
+    <dimen name="news_image_image_margin_end">2dp</dimen>
+    <dimen name="news_image_image_margin_bottom">2dp</dimen>
+
+    <!-- logs_input_editor -->
+    <dimen name="logs_input_editor_margin_top">0dp</dimen>
+    <dimen name="logs_input_editor_margin_bottom">-45dp</dimen>
+    <dimen name="logs_input_editor_margin_start">-10dp</dimen>
+    <dimen name="logs_input_editor_margin_end">-10dp</dimen>
+    <dimen name="logs_input_editor_height">300dp</dimen>
+    <integer name="logs_input_editor_negative_height">-300</integer>
+    <integer name="logs_input_editor_positive_height">300</integer>
+
+    <!-- logs_display -->
+    <dimen name="logs_display_height">250dp</dimen>
+    <dimen name="logs_display_margin_top">16dp</dimen>
+    <dimen name="logs_display_margin_bottom">0dp</dimen>
+    <dimen name="logs_display_margin_start">16dp</dimen>
+    <dimen name="logs_display_margin_end">16dp</dimen>
+    <dimen name="logs_display_image_margin_top">2dp</dimen>
+    <dimen name="logs_display_image_margin_start">2dp</dimen>
+    <dimen name="logs_display_image_margin_end">2dp</dimen>
+    <dimen name="logs_display_image_margin_bottom">2dp</dimen>
+
+    <!-- mine_display -->
+    <dimen name="mine_display_height">250dp</dimen>
+    <dimen name="mine_display_margin_top">16dp</dimen>
+    <dimen name="mine_display_margin_bottom">0dp</dimen>
+    <dimen name="mine_display_margin_start">16dp</dimen>
+    <dimen name="mine_display_margin_end">16dp</dimen>
+    <dimen name="mine_display_image_margin_top">2dp</dimen>
+    <dimen name="mine_display_image_margin_start">2dp</dimen>
+    <dimen name="mine_display_image_margin_end">2dp</dimen>
+    <dimen name="mine_display_image_margin_bottom">2dp</dimen>
+
+    <!-- fragment_news -->
+    <dimen name="fragment_news_layout_margin">0dp</dimen>
+
+    <!-- anim -->
+    <!-- control_appear -->
+    <integer name="control_appear_duration">1000</integer>
+
+    <!-- control_rotate -->
+    <integer name="control_rotate_rotate_duration">2000</integer>
+    <integer name="control_rotate_alpha_duration">2000</integer>
+
+    <!-- control_scale -->
+    <integer name="control_scale_duration">200</integer>
+    <dimen name="control_scale_fromX">0.8</dimen>
+    <dimen name="control_scale_fromY">0.8</dimen>
+
+    <!-- control_scale_less -->
+    <integer name="control_scale_less_duration">200</integer>
+    <dimen name="control_scale_less_fromX">0.9</dimen>
+    <dimen name="control_scale_less_fromY">0.9</dimen>
+
+    <!-- fragment_in -->
+    <integer name="fragment_in_duration">100</integer>
+
+    <!-- fragment_out -->
+    <integer name="fragment_out_duration">100</integer>
+
+</resources>

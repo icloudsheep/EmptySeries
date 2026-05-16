@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/toolTopicBarHeight"
+    android:layout_margin="@dimen/toolTopicBarMargin"
+    android:background="@drawable/edit">
+
+    <TextView
+        android:id="@+id/toolTopicBarText"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/edit_less"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:text="主页 - EmptySecret"
+        android:textSize="16sp" />
+
+    <ImageView
+        android:id="@+id/toolTopicBarBackImage"
+        android:layout_width="@dimen/toolTopicBarBackImageWidth"
+        android:layout_height="match_parent"
+        android:background="@drawable/edit_less"
+        android:src="@mipmap/last"
+        android:textAlignment="center" />
+
+    <ImageView
+        android:id="@+id/toolTopicBarMoreImage"
+        android:layout_width="36dp"
+        android:layout_height="match_parent"
+        android:layout_alignParentEnd="true"
+        android:background="@drawable/edit_less"
+        android:src="@mipmap/more" />
+
+</RelativeLayout>

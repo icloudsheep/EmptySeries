@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/mainThemeColor"
+    tools:context=".LockActivity">
+
+    <include layout="@layout/tool_topic_bar"/>
+
+    <TextView
+        android:id="@+id/lockActivityInputBack"
+        android:layout_width="match_parent"
+        android:layout_height="160dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="80dp"
+        android:layout_marginEnd="16dp"
+        android:background="@drawable/edit"
+        android:gravity="center_horizontal"
+        android:text=""
+        android:textSize="12sp" />
+
+    <EditText
+        android:id="@+id/lockActivityInputEdit"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignStart="@+id/lockActivityInputBack"
+        android:layout_alignTop="@+id/lockActivityInputBack"
+        android:layout_alignEnd="@+id/lockActivityInputBack"
+        android:layout_alignBottom="@+id/lockActivityInputBack"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/edit_least"
+        android:gravity="top"
+        android:hint="键入待加密信息"
+        android:maxLength="5000"
+        android:maxLines="50"
+        android:singleLine="false"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/lockActivitySeedInputBack"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="255dp"
+        android:layout_marginEnd="16dp"
+        android:background="@drawable/edit"
+        android:gravity="center_vertical"
+        android:text=""
+        android:textSize="12sp" />
+
+    <EditText
+        android:id="@+id/lockActivitySeedInputEdit"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignStart="@+id/lockActivitySeedInputBack"
+        android:layout_alignTop="@+id/lockActivitySeedInputBack"
+        android:layout_alignEnd="@+id/lockActivitySeedInputBack"
+        android:layout_alignBottom="@+id/lockActivitySeedInputBack"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/edit_least"
+        android:gravity="top"
+        android:hint="键入密钥"
+        android:inputType="number"
+        android:maxLength="20"
+        android:maxLines="1"
+        android:singleLine="false"
+        android:textSize="12sp" />
+
+    <ImageView
+        android:id="@+id/lockActivityStartImage"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="325dp"
+        android:src="@mipmap/down" />
+
+    <TextView
+        android:id="@+id/lockActivityOutputBack"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="370dp"
+        android:layout_marginEnd="16dp"
+        android:background="@drawable/edit"
+        android:gravity="center_horizontal"
+        android:text=""
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/lockActivityOutputText"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scrollbars="vertical"
+        android:layout_alignStart="@+id/lockActivityOutputBack"
+        android:layout_alignTop="@+id/lockActivityOutputBack"
+        android:layout_alignEnd="@+id/lockActivityOutputBack"
+        android:layout_alignBottom="@+id/lockActivityOutputBack"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/edit_least"
+        android:gravity="top"
+        android:singleLine="false"
+        android:textSize="12sp" />
+
+    <ImageView
+        android:id="@+id/lockActivityCopyImage"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="585dp"
+        android:src="@mipmap/copy" />
+
+</RelativeLayout>

@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:background="@color/mainThemeColor">
+
+    <include layout="@layout/tool_topic_bar" />
+
+    <!--lock-->
+    <TextView
+        android:id="@+id/mainActivityLockBack"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:layout_marginStart="@dimen/mainActivityStartMargin"
+        android:layout_marginTop="80dp"
+        android:layout_marginEnd="@dimen/mainActivityEndMargin"
+        android:background="@drawable/edit"
+        android:gravity="center_horizontal"
+        android:text=""
+        android:textSize="12sp" />
+
+    <ImageView
+        android:id="@+id/mainActivityLockImage"
+        android:background="@drawable/round"
+        android:layout_marginBottom="45dp"
+        android:layout_marginStart="11dp"
+        android:layout_alignBottom="@+id/mainActivityLockBack"
+        android:layout_alignStart="@+id/mainActivityLockBack"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:src="@mipmap/lock" />
+
+    <ImageView
+        android:id="@+id/mainActivityLockLink"
+        android:background="@drawable/round"
+        android:layout_marginBottom="45dp"
+        android:layout_marginEnd="11dp"
+        android:layout_alignBottom="@+id/mainActivityLockBack"
+        android:layout_alignEnd="@+id/mainActivityLockBack"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:src="@mipmap/link" />
+
+    <TextView
+        android:id="@+id/mainActivityLockTopic"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignStart="@+id/mainActivityLockBack"
+        android:layout_alignTop="@+id/mainActivityLockBack"
+        android:layout_alignEnd="@+id/mainActivityLockBack"
+        android:layout_alignBottom="@+id/mainActivityLockBack"
+        android:layout_marginStart="52dp"
+        android:layout_marginEnd="52dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="60dp"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:gravity="bottom"
+        android:textColor="@color/black"
+        android:text="@string/mainActivityLockTopic"/>
+
+    <TextView
+        android:id="@+id/mainActivityLockText"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignStart="@+id/mainActivityLockBack"
+        android:layout_alignTop="@+id/mainActivityLockBack"
+        android:layout_alignEnd="@+id/mainActivityLockBack"
+        android:layout_alignBottom="@+id/mainActivityLockBack"
+        android:layout_marginStart="52dp"
+        android:layout_marginTop="62dp"
+        android:layout_marginEnd="52dp"
+        android:layout_marginBottom="16dp"
+        android:textSize="12sp"
+        android:text="@string/mainActivityLockText" />
+
+    <!--lock-->
+    <TextView
+        android:id="@+id/mainActivityUnLockBack"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:layout_marginStart="@dimen/mainActivityStartMargin"
+        android:layout_marginTop="215dp"
+        android:layout_marginEnd="@dimen/mainActivityEndMargin"
+        android:background="@drawable/edit"
+        android:gravity="center_horizontal"
+        android:text=""
+        android:textSize="12sp" />
+
+    <ImageView
+        android:id="@+id/mainActivityUnLockImage"
+        android:background="@drawable/round"
+        android:layout_marginBottom="45dp"
+        android:layout_marginStart="11dp"
+        android:layout_alignBottom="@+id/mainActivityUnLockBack"
+        android:layout_alignStart="@+id/mainActivityUnLockBack"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:src="@mipmap/unlock" />
+
+    <ImageView
+        android:id="@+id/mainActivityUnLockLink"
+        android:background="@drawable/round"
+        android:layout_marginBottom="45dp"
+        android:layout_marginEnd="11dp"
+        android:layout_alignBottom="@+id/mainActivityUnLockBack"
+        android:layout_alignEnd="@+id/mainActivityUnLockBack"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:src="@mipmap/link" />
+
+    <TextView
+        android:id="@+id/mainActivityUnLockTopic"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignStart="@+id/mainActivityUnLockBack"
+        android:layout_alignTop="@+id/mainActivityUnLockBack"
+        android:layout_alignEnd="@+id/mainActivityUnLockBack"
+        android:layout_alignBottom="@+id/mainActivityUnLockBack"
+        android:layout_marginStart="52dp"
+        android:layout_marginEnd="52dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="60dp"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:gravity="bottom"
+        android:textColor="@color/black"
+        android:text="@string/mainActivityUnLockTopic"/>
+
+    <TextView
+        android:id="@+id/mainActivityUnLockText"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignStart="@+id/mainActivityUnLockBack"
+        android:layout_alignTop="@+id/mainActivityUnLockBack"
+        android:layout_alignEnd="@+id/mainActivityUnLockBack"
+        android:layout_alignBottom="@+id/mainActivityUnLockBack"
+        android:layout_marginStart="52dp"
+        android:layout_marginTop="62dp"
+        android:layout_marginEnd="52dp"
+        android:layout_marginBottom="16dp"
+        android:textSize="12sp"
+        android:text="@string/mainActivityUnLockText" />
+
+
+    <!--
+    <ImageView
+        android:layout_marginStart="@dimen/mainActivityStartMargin"
+        android:layout_marginEnd="@dimen/mainActivityEndMargin"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_marginBottom="80dp"
+        android:src="@mipmap/lock"
+        android:background="@drawable/round"/>
+
+    <ImageView
+        android:layout_marginStart="@dimen/mainActivityStartMargin"
+        android:layout_marginEnd="@dimen/mainActivityEndMargin"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_marginBottom="@dimen/mainActivityBottomMargin"
+        android:src="@mipmap/unlock"
+        android:background="@drawable/round"/>
+    -->
+
+</RelativeLayout>

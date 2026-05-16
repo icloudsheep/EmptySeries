@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/news_text_and_image_height"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/layout_blur"
+    android:layout_marginTop="@dimen/news_text_and_image_margin_top"
+    android:layout_marginBottom="@dimen/news_text_and_image_margin_bottom"
+    android:layout_marginStart="@dimen/news_text_and_image_margin_start"
+    android:layout_marginEnd="@dimen/news_text_and_image_margin_end">
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/news_text_and_image_2_image"
+        android:layout_marginTop="@dimen/news_text_and_image_image_margin_top"
+        android:layout_marginStart="@dimen/news_text_and_image_image_margin_start"
+        android:layout_marginEnd="@dimen/news_text_and_image_image_margin_end"
+        android:layout_width="match_parent"
+        android:layout_height="130dp"
+        android:scaleType="centerCrop"
+        android:src="@mipmap/loading_gif"
+        app:shapeAppearance="@style/roundedCornerStyle"/>
+    <ImageView
+        android:id="@+id/news_text_and_image_2_extra_image"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="6dp"
+        android:layout_alignTop="@+id/news_text_and_image_2_topic"
+        />
+    <TextView
+        android:id="@+id/news_text_and_image_2_topic"
+        android:layout_width="match_parent"
+        android:layout_height="115dp"
+        android:layout_marginStart="15dp"
+        android:layout_marginTop="145dp"
+        android:layout_marginEnd="16dp"
+        android:gravity="center_vertical"
+        android:text=""
+        android:singleLine="true"
+        android:ellipsize="end"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+    <TextView
+        android:id="@+id/news_text_and_image_2_text"
+        android:layout_width="match_parent"
+        android:layout_height="20dp"
+        android:layout_alignBottom="@+id/news_text_and_image_2_topic"
+        android:layout_marginStart="16dp"
+        android:layout_marginBottom="16dp"
+        android:singleLine="true"
+        android:ellipsize="end"
+        android:gravity="bottom"
+        android:text=""
+        android:textSize="10sp" />
+</RelativeLayout>

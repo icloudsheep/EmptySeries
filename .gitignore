@@ -1,0 +1,13 @@
+.vs/
+.gradle/
+.idea/
+
+androidTest/
+test/
+
+gradle/
+build/
+
+.DS_Store
+
+obj/

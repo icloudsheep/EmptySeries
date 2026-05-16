@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/recentOJTasksHeight">
+
+    <ImageView
+        android:id="@+id/recentTaskBack_1"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginStart="@dimen/marginNumber"
+        android:layout_marginTop="@dimen/marginNumber"
+        android:layout_marginEnd="@dimen/marginNumber"
+        android:layout_marginBottom="@dimen/marginNumber"
+        android:scaleType="fitXY"
+        android:src="@mipmap/backgound_fullnew" />
+
+    <ImageView
+        android:id="@+id/recentTaskForward_1"
+        android:layout_width="26dp"
+        android:layout_height="26dp"
+        android:layout_marginTop="50dp"
+        android:layout_marginEnd="22dp"
+        android:layout_alignParentEnd="true"
+        android:src="@mipmap/forward" />
+
+    <TextView
+        android:id="@+id/recentTaskTitle_1"
+        android:layout_width="match_parent"
+        android:layout_height="28dp"
+        android:layout_marginStart="@dimen/marginNumber"
+        android:layout_marginTop="@dimen/marginNumber"
+        android:layout_marginEnd="@dimen/marginNumber"
+        android:layout_marginBottom="@dimen/marginNumber"
+        android:gravity="center"
+        android:text="11111"
+        android:maxLines="1"
+        android:textColor="@color/lessBlack"
+        android:textSize="10dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/recentTaskText_1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginLeft="30dp"
+        android:layout_marginBottom="30dp"
+        android:maxLines="1"
+        android:text="111111"
+        android:textColor="@color/black"
+        android:textSize="8dp" />
+
+
+</RelativeLayout>

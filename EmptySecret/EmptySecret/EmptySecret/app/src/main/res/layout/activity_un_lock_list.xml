@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/mainThemeColor"
+    tools:context=".UnLockListActivity">
+    
+    <include layout="@layout/tool_topic_bar"/>
+
+    <!--BasicUnlock-->
+    <TextView
+        android:id="@+id/UnLockListActivityBasicUnLockBack"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:layout_marginStart="@dimen/UnLockListActivityStartMargin"
+        android:layout_marginTop="80dp"
+        android:layout_marginEnd="@dimen/UnLockListActivityEndMargin"
+        android:background="@drawable/edit"
+        android:gravity="center_horizontal"
+        android:text=""
+        android:textSize="12sp" />
+
+    <ImageView
+        android:id="@+id/UnLockListActivityBasicUnLockImage"
+        android:background="@drawable/round"
+        android:layout_marginBottom="45dp"
+        android:layout_marginStart="11dp"
+        android:layout_alignBottom="@+id/UnLockListActivityBasicUnLockBack"
+        android:layout_alignStart="@+id/UnLockListActivityBasicUnLockBack"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:src="@mipmap/not" />
+
+    <ImageView
+        android:id="@+id/UnLockListActivityBasicUnLockLink"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_alignEnd="@+id/UnLockListActivityBasicUnLockBack"
+        android:layout_alignBottom="@+id/UnLockListActivityBasicUnLockBack"
+        android:layout_marginEnd="11dp"
+        android:layout_marginBottom="45dp"
+        android:background="@drawable/round"
+        android:src="@mipmap/link" />
+
+    <TextView
+        android:id="@+id/UnLockListActivityBasicUnLockTopic"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignStart="@+id/UnLockListActivityBasicUnLockBack"
+        android:layout_alignTop="@+id/UnLockListActivityBasicUnLockBack"
+        android:layout_alignEnd="@+id/UnLockListActivityBasicUnLockBack"
+        android:layout_alignBottom="@+id/UnLockListActivityBasicUnLockBack"
+        android:layout_marginStart="52dp"
+        android:layout_marginEnd="52dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="60dp"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:gravity="bottom"
+        android:textColor="@color/black"
+        android:text="@string/UnLockListActivityBasicUnLockTopic"/>
+
+    <TextView
+        android:id="@+id/UnLockListActivityBasicUnLockText"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignStart="@+id/UnLockListActivityBasicUnLockBack"
+        android:layout_alignTop="@+id/UnLockListActivityBasicUnLockBack"
+        android:layout_alignEnd="@+id/UnLockListActivityBasicUnLockBack"
+        android:layout_alignBottom="@+id/UnLockListActivityBasicUnLockBack"
+        android:layout_marginStart="52dp"
+        android:layout_marginTop="62dp"
+        android:layout_marginEnd="52dp"
+        android:layout_marginBottom="16dp"
+        android:textSize="12sp"
+        android:text="@string/UnLockListActivityBasicUnLockText" />
+
+    <!--RandomUnlock-->
+    <TextView
+        android:id="@+id/UnLockListActivityRandomUnLockBack"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:layout_marginStart="@dimen/UnLockListActivityStartMargin"
+        android:layout_marginTop="215dp"
+        android:layout_marginEnd="@dimen/UnLockListActivityEndMargin"
+        android:background="@drawable/edit"
+        android:gravity="center_horizontal"
+        android:text=""
+        android:textSize="12sp" />
+
+    <ImageView
+        android:id="@+id/UnLockListActivityRandomUnLockImage"
+        android:background="@drawable/round"
+        android:layout_marginBottom="45dp"
+        android:layout_marginStart="11dp"
+        android:layout_alignBottom="@+id/UnLockListActivityRandomUnLockBack"
+        android:layout_alignStart="@+id/UnLockListActivityRandomUnLockBack"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:src="@mipmap/yes" />
+
+    <ImageView
+        android:id="@+id/UnLockListActivityRandomUnLockLink"
+        android:background="@drawable/round"
+        android:layout_marginBottom="45dp"
+        android:layout_marginEnd="11dp"
+        android:layout_alignBottom="@+id/UnLockListActivityRandomUnLockBack"
+        android:layout_alignEnd="@+id/UnLockListActivityRandomUnLockBack"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:src="@mipmap/link" />
+
+    <TextView
+        android:id="@+id/UnLockListActivityRandomUnLockTopic"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignStart="@+id/UnLockListActivityRandomUnLockBack"
+        android:layout_alignTop="@+id/UnLockListActivityRandomUnLockBack"
+        android:layout_alignEnd="@+id/UnLockListActivityRandomUnLockBack"
+        android:layout_alignBottom="@+id/UnLockListActivityRandomUnLockBack"
+        android:layout_marginStart="52dp"
+        android:layout_marginEnd="52dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="60dp"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:gravity="bottom"
+        android:textColor="@color/black"
+        android:text="@string/UnLockListActivityRandomUnLockTopic"/>
+
+    <TextView
+        android:id="@+id/UnLockListActivityRandomUnLockText"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignStart="@+id/UnLockListActivityRandomUnLockBack"
+        android:layout_alignTop="@+id/UnLockListActivityRandomUnLockBack"
+        android:layout_alignEnd="@+id/UnLockListActivityRandomUnLockBack"
+        android:layout_alignBottom="@+id/UnLockListActivityRandomUnLockBack"
+        android:layout_marginStart="52dp"
+        android:layout_marginTop="62dp"
+        android:layout_marginEnd="52dp"
+        android:layout_marginBottom="16dp"
+        android:textSize="12sp"
+        android:text="@string/UnLockListActivityRandomUnLockText" />
+
+</RelativeLayout>

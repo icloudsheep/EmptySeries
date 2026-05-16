@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/mainThemeColor"
+    tools:context=".BasicUnLockActivity">
+
+    <include layout="@layout/tool_topic_bar"/>
+
+    <TextView
+        android:id="@+id/basicUnLockActivityInputBack"
+        android:layout_width="match_parent"
+        android:layout_height="160dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="80dp"
+        android:layout_marginEnd="16dp"
+        android:background="@drawable/edit"
+        android:gravity="center_horizontal"
+        android:text=""
+        android:textSize="12sp" />
+
+    <EditText
+        android:id="@+id/basicUnLockActivityInputEdit"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignStart="@+id/basicUnLockActivityInputBack"
+        android:layout_alignTop="@+id/basicUnLockActivityInputBack"
+        android:layout_alignEnd="@+id/basicUnLockActivityInputBack"
+        android:layout_alignBottom="@+id/basicUnLockActivityInputBack"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/edit_least"
+        android:gravity="top"
+        android:hint="键入待解密信息"
+        android:maxLength="5000"
+        android:maxLines="50"
+        android:singleLine="false"
+        android:textSize="12sp" />
+
+    <ImageView
+        android:id="@+id/basicUnLockActivityStartImage"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="250dp"
+        android:src="@mipmap/down" />
+
+    <TextView
+        android:id="@+id/basicUnLockActivityOutputBack"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="295dp"
+        android:layout_marginEnd="16dp"
+        android:background="@drawable/edit"
+        android:gravity="center_horizontal"
+        android:text=""
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/basicUnLockActivityOutputText"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scrollbars="vertical"
+        android:layout_alignStart="@+id/basicUnLockActivityOutputBack"
+        android:layout_alignTop="@+id/basicUnLockActivityOutputBack"
+        android:layout_alignEnd="@+id/basicUnLockActivityOutputBack"
+        android:layout_alignBottom="@+id/basicUnLockActivityOutputBack"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/edit_least"
+        android:gravity="top"
+        android:singleLine="false"
+        android:textSize="12sp" />
+
+    <ImageView
+        android:id="@+id/basicUnLockActivityCopyImage"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="510dp"
+        android:src="@mipmap/copy" />
+    
+</RelativeLayout>
